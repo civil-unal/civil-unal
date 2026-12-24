@@ -2,7 +2,7 @@
 
 ## Idea
 
-CIVIL es un puente: las dos **I** son las torres, la **V** es la curva del cable y la cinta de abajo es la vía, con sus rayas amarillas. Las letras gruesas, el borde blanco y el contorno oscuro son los de Sistemas y Minas; lo propio es el puente, el amarillo de casco y el petróleo del agua profunda.
+Un puente de celosía que dibuja una **M** (de Minas y de Medellín), con sus pernos a la vista, sobre tres ondas de agua: lo que Civil diseña, calcula y construye. Va en un sello redondo, amarillo y pizarra, con «Ingeniería Civil» arriba y «Facultad de Minas» abajo.
 
 Carácter: cercano, claro, con oficio. No somos solemnes, ni infantiles, ni una página oficial.
 
@@ -10,19 +10,18 @@ Carácter: cercano, claro, con oficio. No somos solemnes, ni infantiles, ni una 
 
 | Archivo | Uso |
 |---|---|
-| `public/img/marca.svg` | Principal, sobre fondos claros |
-| `public/img/marca-barra.svg` | Sin cinta: barra de navegación y portada, donde el espacio es bajo |
-| `public/img/marca-negativo.svg` | Sobre petróleo, tinta o asfalto |
-| `public/img/marca-mono.svg` | Una tinta: sellos, impresos, bordados |
-| `public/img/simbolo.svg` | IVI, para espacios muy pequeños |
-| `public/img/sello.svg` | Redondo, para foto de perfil |
+| `public/img/sello.svg`, `public/img/marca.svg` | El sello completo: la versión principal |
+| `public/img/marca-negativo.svg` | El sello con filo blanco, sobre petróleo, tinta o asfalto |
+| `public/img/marca-mono.svg` | Una tinta: impresos, bordados |
+| `public/img/simbolo.svg` | El puente sin letras, para espacios pequeños |
+| `public/img/marca-barra.svg` | El puente y la palabra CIVIL: la barra de navegación |
 | `public/img/app/icono-*.png`, `public/favicon.svg` | Aplicación instalada y pestaña |
 
-Todas salen de `tools/marca.mjs` con `npm run marca`. Los colores los lee de `src/styles/tokens.css`, así que la marca y la web no se separan. No edites los SVG a mano.
+Todas salen de `tools/marca.mjs` con `npm run marca`. Los colores los lee de `src/styles/tokens.css` (los del sello son los `--sello-*`), así que la marca y la web no se separan. No edites los SVG a mano.
 
-- **Zona de respeto:** el ancho de una I por cada lado.
-- **Tamaño mínimo:** 96 px de ancho con cinta, 60 px sin cinta. Por debajo, el símbolo.
-- **No:** girarla, estirarla, cambiarle colores, ponerle sombra ni usarla junto al escudo de la Universidad como si fuera oficial.
+- **Zona de respeto:** un octavo del diámetro por cada lado.
+- **Tamaño mínimo:** 120 px de diámetro con letras. Por debajo, el puente sin letras.
+- **No:** girarlo, estirarlo, cambiarle colores, ponerle sombra ni usarlo junto al escudo de la Universidad como si fuera oficial.
 
 ## Color
 
@@ -44,9 +43,9 @@ Contraste calculado (WCAG): tinta sobre concreto 14.4, tinta sobre casco 10.2, b
 
 | Familia | Uso |
 |---|---|
-| Civil Perfil | Títulos, cifras grandes y el logo. Es propia: trazos rectos con patines y esquinas en chaflán, como un perfil de acero. La dibuja `tools/letra.py` |
+| Civil Perfil | Títulos, cifras grandes y la palabra CIVIL del logo. Es propia: trazos rectos con patines y esquinas en chaflán, como un perfil de acero. La dibuja `tools/letra.py` |
 | Alfa Slab One | Respaldo de Civil Perfil mientras carga |
-| Graduate | Navegación, rótulos cortos y cinta del logo, como en las webs hermanas |
+| Graduate | Navegación, rótulos cortos y letras del sello, como en las webs hermanas |
 | Barlow | Texto. Su forma viene de las señales de carretera |
 | Barlow Condensed | Cifras en espacios angostos |
 

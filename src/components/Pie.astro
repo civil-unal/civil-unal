@@ -7,7 +7,7 @@ const REDES = [['github', 'GitHub', autor.github], ['instagram', 'Instagram', au
 ---
 <footer class="pie">
   <div class="ancho pie__in">
-    <img src="/img/marca-negativo.svg" alt="Civil Medellín" width="200" height="102" loading="lazy" />
+    <img src="/img/marca-negativo.svg" alt="Ingeniería Civil, Facultad de Minas" width="168" height="168" loading="lazy" />
     <div>
       <p class="pie__autor">Creación y desarrollo web: <a href={autor.instagram.url} target="_blank" rel="author noopener">{autor.nombre}</a></p>
       <ul class="pie__redes">{REDES.map(([icono, red, url]) => <li><a href={url} target={url.startsWith('http') ? '_blank' : undefined} rel="noopener" aria-label={`${red} de ${autor.nombre}`}><Icono nombre={icono} /></a></li>)}</ul>
