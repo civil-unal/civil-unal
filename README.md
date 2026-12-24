@@ -12,7 +12,9 @@ npm test         # pruebas (necesita dist/ y Google Chrome instalado)
 npm run marca    # vuelve a generar el logo y sus versiones
 ```
 
-Es un sitio estático de Astro: se publica en Vercel sin configurar nada. Si el dominio no es `civil-medellin.vercel.app`, cámbialo en la variable `SITIO` o en `astro.config.mjs`.
+Es un sitio estático de Astro. Cada cambio en `main` se publica solo en GitHub Pages (`.github/workflows/pages.yml`); en Settings → Pages, la fuente debe ser «GitHub Actions». También funciona en Vercel sin configurar nada.
+
+La dirección de la web sale sola en los dos casos. Para compilarla con otra: `SITIO=https://ejemplo.com/carpeta npm run build`.
 
 ## Qué cambiar y dónde
 
@@ -45,6 +47,7 @@ No hay cuentas, servidor ni analítica. La historia académica, las notas y los 
 | `06-paginas` | Contenido, enlaces, SEO |
 | `07-visual` | Celular, tableta y computador en Chrome |
 | `08-funciones` | Lo que una persona hace en cada sección |
+| `10-carpeta` | Que la web funcione dentro de una carpeta, como en GitHub Pages |
 | `09-rediseno` | Fotos reales, sin mascota ni animaciones de adorno, malla e información como en Sistemas |
 
 Las pruebas se escribieron antes que la web y no se cambian para que pasen. La única excepción es el color principal en `01-marca`, que pasó de naranja a amarillo por decisión de diseño.

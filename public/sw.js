@@ -1,7 +1,7 @@
 /* Service worker: hace instalable la web y deja ver lo último guardado sin internet. Cómo lo hace:
    lo pedido hace menos de 5 minutos sale de la copia; lo demás va a la red y, si no hay, se usa la última copia.
    Al recargar se pide todo de nuevo. No toca nada de otros dominios. */
-const CACHE = 'civil-v2';
+const CACHE = 'civil-v3';
 const RECIENTE = 5 * 60 * 1000;
 const MAXIMO = 150; // cada versión publicada trae archivos con otro nombre: los más viejos se van
 let recargadoEn = 0;
@@ -9,7 +9,7 @@ let recargadoEn = 0;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
   const claves = await caches.keys();
-  await Promise.all(claves.filter((c) => c !== CACHE).map((c) => caches.delete(c)));
+  await Promise.all(claves.filter((c) => c.startsWith('civil-') && c !== CACHE).map((c) => caches.delete(c)));
   await self.clients.claim();
 })()));
 

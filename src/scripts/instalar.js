@@ -33,7 +33,7 @@ document.addEventListener('click', async (e) => {
 ventana.addEventListener('click', (e) => { if (e.target === ventana || e.target.closest('[data-cerrar]')) ventana.close(); });
 document.getElementById('instalar-copiar').addEventListener('click', async (e) => {
   const texto = e.currentTarget.querySelector('span');
-  try { await navigator.clipboard.writeText(location.origin); texto.textContent = 'Enlace copiado'; } catch { texto.textContent = location.host; }
+  try { await navigator.clipboard.writeText(new URL(import.meta.env.BASE_URL, location.origin).href); texto.textContent = 'Enlace copiado'; } catch { texto.textContent = location.host; }
 });
 
 if (import.meta.env.PROD && 'serviceWorker' in navigator) addEventListener('load', registrar);

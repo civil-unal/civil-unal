@@ -98,5 +98,5 @@ export function pintarTodo(caja, datos) {
 }
 export function resumen({ nombre, avance, historia }) {
   const papa = historia.papa === null ? '' : `\nPAPA: ${numero(historia.papa, 1)}`;
-  return `${nombre || 'Mi avance'} en Ingeniería Civil, UNAL Medellín\n${etapa(avance.nivel)}: ${avance.aprobados} de ${avance.exigidos} créditos (${numero(avance.porcentaje, 1)} %)${papa}\nHaz el tuyo en ${location.origin}/avance`;
+  return `${nombre || 'Mi avance'} en Ingeniería Civil, UNAL Medellín\n${etapa(avance.nivel)}: ${avance.aprobados} de ${avance.exigidos} créditos (${numero(avance.porcentaje, 1)} %)${papa}\nHaz el tuyo en ${new URL('/avance', location.origin).href}`;
 }
