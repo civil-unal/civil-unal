@@ -1,0 +1,130 @@
+{
+  "componentes": [
+    {
+      "id": "fundamentacion",
+      "nombre": "Fundamentación"
+    },
+    {
+      "id": "disciplinar",
+      "nombre": "Disciplinar o profesional"
+    },
+    {
+      "id": "libre",
+      "nombre": "Libre elección"
+    }
+  ],
+  "agrupaciones": [
+    {
+      "id": "dibujo",
+      "componente": "fundamentacion",
+      "nombre": "Dibujo para Ingeniería",
+      "exigidos": 3,
+      "obligatorios": 3,
+      "optativos": 0
+    },
+    {
+      "id": "matematicas",
+      "componente": "fundamentacion",
+      "nombre": "Matemáticas, Probabilidad y Estadística",
+      "exigidos": 27,
+      "obligatorios": 27,
+      "optativos": 0
+    },
+    {
+      "id": "fisica",
+      "componente": "fundamentacion",
+      "nombre": "Física",
+      "exigidos": 4,
+      "obligatorios": 4,
+      "optativos": 0
+    },
+    {
+      "id": "informatica",
+      "componente": "fundamentacion",
+      "nombre": "Herramientas Informáticas",
+      "exigidos": 3,
+      "obligatorios": 3,
+      "optativos": 0
+    },
+    {
+      "id": "optativas-fundamentacion",
+      "componente": "fundamentacion",
+      "nombre": "Optativas de Fundamentación",
+      "exigidos": 4,
+      "obligatorios": 0,
+      "optativos": 4
+    },
+    {
+      "id": "basicas",
+      "componente": "disciplinar",
+      "nombre": "Básicas Disciplinares",
+      "exigidos": 21,
+      "obligatorios": 21,
+      "optativos": 0
+    },
+    {
+      "id": "hidraulica",
+      "componente": "disciplinar",
+      "nombre": "Hidráulica",
+      "exigidos": 12,
+      "obligatorios": 9,
+      "optativos": 3
+    },
+    {
+      "id": "estructuras",
+      "componente": "disciplinar",
+      "nombre": "Estructuras",
+      "exigidos": 17,
+      "obligatorios": 14,
+      "optativos": 3
+    },
+    {
+      "id": "geotecnia",
+      "componente": "disciplinar",
+      "nombre": "Geotecnia",
+      "exigidos": 15,
+      "obligatorios": 12,
+      "optativos": 3
+    },
+    {
+      "id": "vias",
+      "componente": "disciplinar",
+      "nombre": "Vías y Transporte",
+      "exigidos": 10,
+      "obligatorios": 7,
+      "optativos": 3
+    },
+    {
+      "id": "construccion",
+      "componente": "disciplinar",
+      "nombre": "Construcción",
+      "exigidos": 12,
+      "obligatorios": 12,
+      "optativos": 0
+    },
+    {
+      "id": "proyectos",
+      "componente": "disciplinar",
+      "nombre": "Proyectos en Ingeniería",
+      "exigidos": 10,
+      "obligatorios": 10,
+      "optativos": 0
+    },
+    {
+      "id": "trabajo-grado",
+      "componente": "disciplinar",
+      "nombre": "Trabajo de Grado",
+      "exigidos": 6,
+      "obligatorios": 6,
+      "optativos": 0
+    },
+    {
+      "id": "libre",
+      "componente": "libre",
+      "nombre": "Libre elección",
+      "exigidos": 36,
+      "obligatorios": 0,
+      "optativos": 36
+    }
+  ]
+}

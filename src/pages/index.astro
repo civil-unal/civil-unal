@@ -1,0 +1,111 @@
+---
+import '../styles/inicio.css';
+import Areas from '../components/Areas.astro';
+import Base from '../layouts/Base.astro';
+import Drive from '../components/Drive.astro';
+import Foto from '../components/Foto.astro';
+import Icono from '../components/Icono.astro';
+import Portada from '../components/Portada.astro';
+import { SITIO } from '../data/sitio.js';
+
+const HITOS = [
+  { anio: 1892, texto: 'Arranca Ingeniería Civil y de Minas, para formar a quienes harían el Ferrocarril de Antioquia.' },
+  { anio: 1911, texto: 'El Decreto 804, del 30 de agosto, crea el programa de Ingeniería Civil.' },
+  { anio: 1948, texto: 'Civil deja de compartir título con Minas y estrena plan propio, con tesis al final.' },
+  { anio: 2009, texto: 'Llega la primera acreditación de alta calidad.' },
+  { anio: 2019, texto: 'Empieza el plan que cursas hoy: 180 créditos en 10 semestres.' },
+];
+const GALERIA = [
+  ['gps', 'Topografía en el campus'], ['cilindro', 'Ensayo de concreto'], ['escalas', 'Camino a clase'], ['suelos', 'Muestra de suelo'],
+  ['losa', 'Visita a una obra'], ['brujula', 'Brújula de topografía'], ['arco', 'Bloque M5'], ['dial', 'Máquina de ensayos'],
+] as const;
+const LLEGAS = ['Ves un puente y quieres saber por qué no se cae.', 'Te gusta más resolver en equipo que lucirte solo.', 'Tienes disciplina: un cálculo mal hecho aquí sí importa.', 'Te duele cuando a un barrio no le llega el agua.'];
+const SALES = ['Bases científicas sólidas en las cuatro áreas.', 'Criterio para diseñar, construir y dirigir obras con ética.', 'Herramientas para investigar o para montar tu propia empresa.', 'Ganas de cambiar el territorio, no solo de llenarlo de concreto.'];
+const INVESTIGACION = ['Estabilidad en Geoestructuras', 'VITRA, vías y transporte', 'Grupo de Geotecnia', 'Mecánica Computacional y Análisis de Estructuras'];
+const FOTO_GRUPO = [['marco', 'Laboratorio de Estructuras de la Facultad'], ['planos', 'Trabajo sobre planos en la Facultad']] as const;
+---
+<Base titulo="Ingeniería Civil UNAL Medellín · Malla, avance y rutas" pagina="inicio"
+  descripcion="La web estudiantil de Ingeniería Civil de la UNAL Medellín: malla interactiva, avance de carrera, rutas intercampus, convenios y tus representantes.">
+  <main>
+    <Portada />
+    <Areas />
+
+    <section class="sec historia">
+      <div class="ancho historia__in">
+        <div>
+          <h2 class="h" data-rv>Nacimos para hacer pasar un tren</h2>
+          <ol class="hitos">{HITOS.map((h) => <li><b>{h.anio}</b><p>{h.texto}</p></li>)}</ol>
+        </div>
+        <figure class="historia__f"><Foto nombre="ferrocarril" /><figcaption>Túnel del Ferrocarril de Antioquia</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="sec perfil">
+      <div class="ancho perfil__in">
+        <div><h2 class="h" data-rv>Lo tuyo es Civil si…</h2><ul class="perfil__si">{LLEGAS.map((t) => <li>{t}</li>)}</ul></div>
+        <div class="perfil__sales">
+          <h3 class="sub">Y sales con</h3>
+          <ul>{SALES.map((t) => <li><Icono nombre="check" />{t}</li>)}</ul>
+          <a href={SITIO.programa.enlaces.pagina} target="_blank" rel="noopener">Ver el programa en la página de la Facultad</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec vida">
+      <div class="ancho"><h2 class="h" data-rv>Aquí se aprende con las manos</h2></div>
+      <ul class="vida__l" tabindex="0" aria-label="Fotos de laboratorios y campus">
+        {GALERIA.map(([nombre, pie]) => <li><Foto nombre={nombre} /><span class="vidrio">{pie}</span></li>)}
+      </ul>
+    </section>
+
+    <section class="sec grupos" id="grupos">
+      <div class="ancho">
+        <div class="sec__cab"><h2 class="h" data-rv>Lo mejor pasa fuera de clase</h2><p>Dos grupos estudiantiles donde se aprende haciendo. Escríbeles por Instagram y pregunta cuándo se reúnen.</p></div>
+        <div class="grupos__in">
+          {SITIO.grupos.map((g, i) => (
+            <article class="grupo">
+              <figure><Foto nombre={FOTO_GRUPO[i][0]} /><figcaption>{FOTO_GRUPO[i][1]}</figcaption></figure>
+              <h3 class="sub">{g.sigla}</h3>
+              <p class="grupo__n">{g.nombre}</p>
+              <p>{g.texto}</p>
+              <a class="boton" href={g.instagram.url} target="_blank" rel="noopener"><Icono nombre="instagram" />{g.instagram.cuenta}</a>
+            </article>
+          ))}
+        </div>
+        <p class="grupos__mas"><b>Si quieres investigar</b>, en la Facultad también están {INVESTIGACION.slice(0, -1).join('; ')}; y {INVESTIGACION.at(-1)}. <a href={SITIO.programa.enlaces.investigacion} target="_blank" rel="noopener">Ver los grupos de investigación</a></p>
+      </div>
+    </section>
+
+    <section class="lleva">
+      <div class="ancho lleva__in">
+        <div>
+          <h2>Civil en tu bolsillo</h2>
+          <p>Instálala en el celular o el computador. Lo que ya viste funciona sin internet.</p>
+        </div>
+        <button type="button" class="boton boton--oscuro" data-instalar><Icono nombre="download" />Instalar gratis</button>
+      </div>
+    </section>
+
+    <section class="gente" id="representantes">
+      <Foto nombre="plazuela" class="gente__f" />
+      <div class="ancho">
+        <div class="gente__in vidrio">
+          <div>
+            <h2 class="sub">¿Algo no cuadra? Escríbeles</h2>
+            <p class="gente__p">Tus representantes llevan tus dudas hasta donde se decide.</p>
+          </div>
+          <ul class="reps">
+            {SITIO.representantes.map((r) => (
+              <li><h3 class="reps__n">{r.nombre}</h3><a href={r.url} target="_blank" rel="noopener" aria-label={`Escribir por WhatsApp a ${r.nombre}`}><Icono nombre="message-circle" />{r.celular}</a></li>
+            ))}
+          </ul>
+          <div class="canales">
+            <a class="canal canal--wa" href={SITIO.whatsapp} target="_blank" rel="noopener"><Icono nombre="users" /><b>Grupo de WhatsApp</b></a>
+            <a class="canal" href={SITIO.instagram.url} target="_blank" rel="noopener"><Icono nombre="instagram" /><b>{SITIO.instagram.cuenta}</b></a>
+            <Drive />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>

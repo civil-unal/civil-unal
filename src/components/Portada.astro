@@ -1,0 +1,25 @@
+---
+import '../styles/portada.css';
+import Foto from './Foto.astro';
+import { SITIO } from '../data/sitio.js';
+const { programa: p } = SITIO;
+const FICHA = [
+  [p.creditos, 'créditos'], [p.semestres, 'semestres'], [p.creacion, 'año de creación'],
+  [p.codigoSia, 'código en el SIA'], [p.snies, 'código SNIES'], [p.titulo, 'título que recibes'],
+];
+---
+<section class="portada">
+  <picture class="portada__f">
+    <source media="(max-width: 700px)" srcset="/img/fotos/puente-celular.webp" width="900" height="1300" />
+    <Foto nombre="puente" primera />
+  </picture>
+  <div class="ancho portada__in">
+    <h1 class="portada__t">Ingeniería Civil <span>en la UNAL Medellín</span></h1>
+    <div class="portada__v vidrio">
+      <p class="portada__p">Tu malla, tu avance, los buses y tus representantes, en un solo lugar.</p>
+      <dl class="ficha">
+        {FICHA.map(([valor, que]) => <div><dt>{que}</dt><dd>{valor}</dd></div>)}
+      </dl>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,699 @@
+{
+  "asignaturas": [
+    {
+      "codigo": "1000004-M",
+      "nombre": "Cálculo Diferencial",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "matematicas",
+      "semestre": 1,
+      "prerrequisitos": [],
+      "whatsapp": "https://chat.whatsapp.com/BbiNmrfk09eLd5TP7aSYqo"
+    },
+    {
+      "codigo": "1000008-M",
+      "nombre": "Geometría Vectorial y Analítica",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "matematicas",
+      "semestre": 1,
+      "prerrequisitos": [],
+      "whatsapp": "https://chat.whatsapp.com/IJm4C8FXrDw6pcucHvf1rb"
+    },
+    {
+      "codigo": "3007500",
+      "nombre": "Dibujo Asistido por Computador",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "dibujo",
+      "semestre": 1,
+      "prerrequisitos": [],
+      "porConfirmar": "La tabla de agrupaciones del programa imprime este código con el nombre «Geometría Vectorial y Analítica». La malla del mismo documento lo llama Dibujo Asistido por Computador."
+    },
+    {
+      "codigo": "1000005-M",
+      "nombre": "Cálculo Integral",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "matematicas",
+      "semestre": 2,
+      "prerrequisitos": [
+        "1000004-M"
+      ],
+      "whatsapp": "https://chat.whatsapp.com/CJ5GSTAAMM1CZN7d6StQjX"
+    },
+    {
+      "codigo": "1000003-M",
+      "nombre": "Álgebra Lineal",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "matematicas",
+      "semestre": 2,
+      "prerrequisitos": [
+        "1000008-M"
+      ],
+      "whatsapp": "https://chat.whatsapp.com/FQd8uw0RPKVKPEdkGQTHJJ"
+    },
+    {
+      "codigo": "1000019-M",
+      "nombre": "Física Mecánica",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "fisica",
+      "semestre": 2,
+      "prerrequisitos": [
+        "1000004-M",
+        "1000008-M"
+      ]
+    },
+    {
+      "codigo": "1000006-M",
+      "nombre": "Cálculo en Varias Variables",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "matematicas",
+      "semestre": 3,
+      "prerrequisitos": [
+        "1000005-M"
+      ],
+      "whatsapp": "https://chat.whatsapp.com/J1QLLSgQ6m7JCERd8FAqEO"
+    },
+    {
+      "codigo": "1000007-M",
+      "nombre": "Ecuaciones Diferenciales",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "matematicas",
+      "semestre": 3,
+      "prerrequisitos": [
+        "1000005-M",
+        "1000003-M"
+      ],
+      "whatsapp": "https://chat.whatsapp.com/E0J9vaSAkUg4DVWRLHKUp4"
+    },
+    {
+      "codigo": "3010479",
+      "nombre": "Topografía",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "basicas",
+      "semestre": 3,
+      "prerrequisitos": [
+        "3007500"
+      ]
+    },
+    {
+      "codigo": "3010448",
+      "nombre": "Mecánica Básica",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "basicas",
+      "semestre": 3,
+      "prerrequisitos": [
+        "1000019-M"
+      ]
+    },
+    {
+      "codigo": "3010651",
+      "nombre": "Estadística I",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "matematicas",
+      "semestre": 4,
+      "prerrequisitos": [
+        "1000005-M"
+      ]
+    },
+    {
+      "codigo": "3010449",
+      "nombre": "Mecánica de Materiales",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "basicas",
+      "semestre": 4,
+      "prerrequisitos": [
+        "1000007-M",
+        "3010448"
+      ]
+    },
+    {
+      "codigo": "3010487",
+      "nombre": "Geomática Digital",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "basicas",
+      "semestre": 4,
+      "prerrequisitos": [
+        "3010479"
+      ]
+    },
+    {
+      "codigo": "3010460",
+      "nombre": "Geología Aplicada",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "basicas",
+      "semestre": 4,
+      "prerrequisitos": [],
+      "requisitosAvance": [
+        {
+          "componente": "plan",
+          "porcentaje": 26
+        }
+      ]
+    },
+    {
+      "codigo": "3010408",
+      "nombre": "Fundamentos de Proyectos en Ingeniería",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "proyectos",
+      "semestre": 4,
+      "prerrequisitos": [],
+      "requisitosAvance": [
+        {
+          "componente": "fundamentacion",
+          "porcentaje": 40
+        }
+      ],
+      "porConfirmar": "El programa también pide 3010414, Introducción a la Ingeniería Administrativa, que no está en este plan. Confírmalo con la Facultad."
+    },
+    {
+      "codigo": "3006960",
+      "nombre": "Mecánica de Fluidos",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "basicas",
+      "semestre": 5,
+      "prerrequisitos": [
+        "1000007-M",
+        "1000019-M"
+      ]
+    },
+    {
+      "codigo": "3010450",
+      "nombre": "Mecánica Estructural",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "estructuras",
+      "semestre": 5,
+      "prerrequisitos": [
+        "3010449"
+      ]
+    },
+    {
+      "codigo": "3010488",
+      "nombre": "Ingeniería de Tránsito",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "vias",
+      "semestre": 5,
+      "prerrequisitos": [
+        "3010651"
+      ]
+    },
+    {
+      "codigo": "3010447",
+      "nombre": "Mecánica de Suelos",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "geotecnia",
+      "semestre": 5,
+      "prerrequisitos": [
+        "3010460",
+        "3010448"
+      ]
+    },
+    {
+      "codigo": "3010435",
+      "nombre": "Fundamentos de Programación",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "informatica",
+      "semestre": 5,
+      "prerrequisitos": [
+        "1000003-M"
+      ]
+    },
+    {
+      "codigo": "3007383",
+      "nombre": "Hidráulica",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "hidraulica",
+      "semestre": 6,
+      "prerrequisitos": [
+        "3006960"
+      ]
+    },
+    {
+      "codigo": "3007405",
+      "nombre": "Diseño Estructural Básico",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "estructuras",
+      "semestre": 6,
+      "prerrequisitos": [
+        "3010450"
+      ]
+    },
+    {
+      "codigo": "3007408",
+      "nombre": "Diseño Geométrico de Vías",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "vias",
+      "semestre": 6,
+      "prerrequisitos": [
+        "3010487",
+        "3010488"
+      ]
+    },
+    {
+      "codigo": "3007416",
+      "nombre": "Pavimentos",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "geotecnia",
+      "semestre": 6,
+      "prerrequisitos": [
+        "3010447"
+      ]
+    },
+    {
+      "codigo": "3010407",
+      "nombre": "Estructuración y Evaluación de Proyectos de Ingeniería",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "proyectos",
+      "semestre": 6,
+      "prerrequisitos": [
+        "3010408"
+      ],
+      "requisitosAvance": [
+        {
+          "componente": "disciplinar",
+          "porcentaje": 20
+        }
+      ]
+    },
+    {
+      "codigo": "3007385",
+      "nombre": "Hidrología",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "hidraulica",
+      "semestre": 7,
+      "prerrequisitos": [
+        "3006960",
+        "3010651"
+      ]
+    },
+    {
+      "codigo": "3007407",
+      "nombre": "Diseño Estructural Avanzado",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "estructuras",
+      "semestre": 7,
+      "prerrequisitos": [
+        "3007405"
+      ]
+    },
+    {
+      "codigo": "3007496",
+      "nombre": "Construcción de Infraestructura Vial",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "construccion",
+      "semestre": 7,
+      "prerrequisitos": [
+        "3007408"
+      ]
+    },
+    {
+      "codigo": "3010445",
+      "nombre": "Ingeniería Geotécnica",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "geotecnia",
+      "semestre": 7,
+      "prerrequisitos": [
+        "3010447"
+      ]
+    },
+    {
+      "codigo": "3007371",
+      "nombre": "Acueductos y Alcantarillados",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "hidraulica",
+      "semestre": 8,
+      "prerrequisitos": [
+        "3007383"
+      ]
+    },
+    {
+      "codigo": "3007375",
+      "nombre": "Diseño Básico de Estructuras de Acero",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "estructuras",
+      "semestre": 8,
+      "prerrequisitos": [
+        "3010450"
+      ]
+    },
+    {
+      "codigo": "3007404",
+      "nombre": "Construcción de Edificaciones",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "construccion",
+      "semestre": 8,
+      "prerrequisitos": [
+        "3007405"
+      ]
+    },
+    {
+      "codigo": "3010439",
+      "nombre": "Proyecto Integrado de Ingeniería",
+      "creditos": 4,
+      "obligatoria": true,
+      "agrupacion": "proyectos",
+      "semestre": 9,
+      "prerrequisitos": [
+        "3010407"
+      ],
+      "requisitosAvance": [
+        {
+          "componente": "fundamentacion",
+          "porcentaje": 100
+        },
+        {
+          "componente": "disciplinar",
+          "porcentaje": 70
+        }
+      ]
+    },
+    {
+      "codigo": "3007498",
+      "nombre": "Trabajo de Grado",
+      "creditos": 6,
+      "obligatoria": true,
+      "agrupacion": "trabajo-grado",
+      "semestre": 10,
+      "prerrequisitos": [],
+      "requisitosAvance": [
+        {
+          "componente": "disciplinar",
+          "porcentaje": 80
+        },
+        {
+          "componente": "fundamentacion",
+          "porcentaje": 100
+        }
+      ],
+      "porConfirmar": "También puedes elegir 3010682 Práctica de Extensión o 3007499 Trabajo de Grado, asignaturas de posgrado (6 créditos)."
+    },
+    {
+      "codigo": "3010659",
+      "nombre": "Programación y Presupuestos",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "construccion",
+      "semestre": 10,
+      "prerrequisitos": [],
+      "requisitosAvance": [
+        {
+          "componente": "plan",
+          "porcentaje": 70
+        }
+      ]
+    },
+    {
+      "codigo": "3010655",
+      "nombre": "Gerencia y Administración de Proyectos Civiles",
+      "creditos": 3,
+      "obligatoria": true,
+      "agrupacion": "construccion",
+      "semestre": 10,
+      "prerrequisitos": [],
+      "requisitosAvance": [
+        {
+          "componente": "plan",
+          "porcentaje": 70
+        }
+      ]
+    },
+    {
+      "codigo": "1000017-M",
+      "nombre": "Física de Electricidad y Magnetismo",
+      "creditos": 4,
+      "obligatoria": false,
+      "agrupacion": "optativas-fundamentacion",
+      "semestre": null,
+      "prerrequisitos": [
+        "1000019-M",
+        "1000005-M"
+      ]
+    },
+    {
+      "codigo": "1000020-M",
+      "nombre": "Física de Oscilaciones, Ondas y Óptica",
+      "creditos": 4,
+      "obligatoria": false,
+      "agrupacion": "optativas-fundamentacion",
+      "semestre": null,
+      "prerrequisitos": [
+        "1000019-M",
+        "1000007-M"
+      ]
+    },
+    {
+      "codigo": "3006907",
+      "nombre": "Métodos Numéricos",
+      "creditos": 4,
+      "obligatoria": false,
+      "agrupacion": "optativas-fundamentacion",
+      "semestre": null,
+      "prerrequisitos": [
+        "1000005-M",
+        "1000003-M"
+      ]
+    },
+    {
+      "codigo": "3006905",
+      "nombre": "Matemáticas Especiales",
+      "creditos": 4,
+      "obligatoria": false,
+      "agrupacion": "optativas-fundamentacion",
+      "semestre": null,
+      "prerrequisitos": [
+        "1000007-M"
+      ]
+    },
+    {
+      "codigo": "3007387",
+      "nombre": "Ingeniería de los Recursos Hidráulicos",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "hidraulica",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007383"
+      ]
+    },
+    {
+      "codigo": "3007393",
+      "nombre": "Obras Hidráulicas",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "hidraulica",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007383"
+      ]
+    },
+    {
+      "codigo": "3007382",
+      "nombre": "Hidráulica Fluvial",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "hidraulica",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007383"
+      ]
+    },
+    {
+      "codigo": "3007389",
+      "nombre": "Ingeniería de Puertos y Costas",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "hidraulica",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007383"
+      ]
+    },
+    {
+      "codigo": "3008597",
+      "nombre": "Hidrología Aplicada",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "hidraulica",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007385"
+      ]
+    },
+    {
+      "codigo": "3007390",
+      "nombre": "Materiales Compuestos",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "estructuras",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007407"
+      ]
+    },
+    {
+      "codigo": "3007378",
+      "nombre": "Diseño Sismo Resistente",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "estructuras",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007407"
+      ]
+    },
+    {
+      "codigo": "3009152",
+      "nombre": "Mampostería Estructural",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "estructuras",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007407"
+      ]
+    },
+    {
+      "codigo": "3007399",
+      "nombre": "Puentes",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "estructuras",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007407"
+      ]
+    },
+    {
+      "codigo": "3007386",
+      "nombre": "Hormigón Pretensionado",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "estructuras",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007407"
+      ]
+    },
+    {
+      "codigo": "3009716",
+      "nombre": "Introducción al Análisis Matricial de Estructuras",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "estructuras",
+      "semestre": null,
+      "prerrequisitos": [
+        "3010450"
+      ]
+    },
+    {
+      "codigo": "3007414",
+      "nombre": "Mecánica de Rocas",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "geotecnia",
+      "semestre": null,
+      "prerrequisitos": [
+        "3010447"
+      ]
+    },
+    {
+      "codigo": "3007409",
+      "nombre": "Agua en el Suelo",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "geotecnia",
+      "semestre": null,
+      "prerrequisitos": [
+        "3010445"
+      ]
+    },
+    {
+      "codigo": "3007410",
+      "nombre": "Estabilidad de Laderas",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "geotecnia",
+      "semestre": null,
+      "prerrequisitos": [
+        "3010445"
+      ]
+    },
+    {
+      "codigo": "3007570",
+      "nombre": "Ferrocarriles",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "vias",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007408"
+      ]
+    },
+    {
+      "codigo": "3007402",
+      "nombre": "Transporte Urbano",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "vias",
+      "semestre": null,
+      "prerrequisitos": [],
+      "requisitosAvance": [
+        {
+          "componente": "plan",
+          "porcentaje": 60
+        }
+      ]
+    },
+    {
+      "codigo": "3007400",
+      "nombre": "Tópicos de Diseño de Vías",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "vias",
+      "semestre": null,
+      "prerrequisitos": [
+        "3007408"
+      ]
+    },
+    {
+      "codigo": "3009126",
+      "nombre": "Técnicas de Ingeniería de Tránsito",
+      "creditos": 3,
+      "obligatoria": false,
+      "agrupacion": "vias",
+      "semestre": null,
+      "prerrequisitos": [
+        "3010488"
+      ]
+    }
+  ]
+}

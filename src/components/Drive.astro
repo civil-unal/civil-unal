@@ -1,0 +1,26 @@
+---
+// El drive de recursos: basta poner el enlace en src/data/sitio.js. «grande» es la versión de la malla.
+import Icono from './Icono.astro';
+import { SITIO } from '../data/sitio.js';
+interface Props { grande?: boolean }
+const { grande = false } = Astro.props;
+const { drive, programa: { enlaces } } = SITIO;
+---
+{grande ? (
+  <aside class="unidad" data-drive aria-label="Recursos académicos">
+    <span class="unidad__i"><Icono nombre="files" px={28} /></span>
+    <div class="unidad__c">
+      <h2>Unidad Compartida de Civil</h2>
+      <p>Material de apoyo que comparten los estudiantes, organizado por materia.</p>
+      <p class="unidad__b">
+        {drive ? <a class="boton" href={drive} target="_blank" rel="noopener">Ir a la Unidad Compartida</a> : <b class="unidad__p">Muy pronto</b>}
+        <a href={enlaces.tutorias} target="_blank" rel="noopener">Tutorías GEA</a>
+        <a href={enlaces.malla} target="_blank" rel="noopener">Malla oficial en PDF</a>
+      </p>
+    </div>
+  </aside>
+) : drive ? (
+  <a class="canal" data-drive href={drive} target="_blank" rel="noopener"><Icono nombre="files" /><b>Drive de recursos</b></a>
+) : (
+  <p class="canal" data-drive><Icono nombre="files" /><b>Drive de recursos: muy pronto</b></p>
+)}

@@ -1,0 +1,6 @@
+/* Letra propia de Civil: se dibuja con tools/letra.py */
+@font-face {
+  font-family: 'Civil Perfil';
+  src: url('./civil-perfil.woff2') format('woff2');
+  font-display: swap;
+}

@@ -1,0 +1,7 @@
+---
+// Título con la letra propia de Civil (tools/letra.py)
+interface Props { texto: string; nivel?: 1 | 2; class?: string }
+const { texto, nivel = 2, class: clase } = Astro.props;
+const Tag = `h${nivel}` as 'h1';
+---
+<Tag class:list={['letras', clase]}>{texto}</Tag>

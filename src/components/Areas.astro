@@ -1,0 +1,28 @@
+---
+import '../styles/areas.css';
+import Foto from './Foto.astro';
+import { asignaturas } from '../data/malla/asignaturas.json';
+const AREAS = ([
+  { id: 'estructuras', nombre: 'Estructuras', texto: 'Edificios, puentes y casas que resisten su peso, el viento y los sismos.' },
+  { id: 'hidraulica', nombre: 'Hidráulica', texto: 'Acueductos, ríos y lluvias: que el agua llegue y no arrase.' },
+  { id: 'geotecnia', nombre: 'Geotecnia', texto: 'Suelos, rocas y cimentaciones: lo que no se ve y lo carga todo.' },
+  { id: 'vias', nombre: 'Vías y Transporte', texto: 'Carreteras, pavimentos y tránsito para llegar sin perder el día.' },
+] as const).map((a) => ({ ...a, materias: asignaturas.filter((m) => m.agrupacion === a.id && m.obligatoria).map((m) => m.nombre) }));
+---
+<section class="sec" id="areas">
+  <div class="ancho">
+    <div class="sec__cab"><h2 class="h" data-rv>Cuatro áreas, una sola obra</h2><p>Todo proyecto civil las necesita juntas. Así se ven en los laboratorios de la Facultad.</p></div>
+    <ul class="areas">
+      {AREAS.map((a) => (
+        <li class={`area area--${a.id}`}>
+          <Foto nombre={a.id} />
+          <div class="area__c vidrio">
+            <h3>{a.nombre}</h3>
+            <p>{a.texto}</p>
+            <p class="area__m">{a.materias.join(', ')}.</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
