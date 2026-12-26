@@ -26,14 +26,13 @@
   --exito: #1c6b45;
   --peligro: #b3261e;
   --peligro-claro: #fbe4e1;
-  --sello-pizarra: #434a54;
-  --sello-oro: #ffb612;
-  --sello-brillo: #ffd56b;
-  --sello-miel: #e39a00;
-  --sello-bronce: #a96f00;
-  --sello-rio: #2f5f86;
-  --sello-brisa: #6d8faa;
-  --sello-niebla: #a9bdcd;
+  /* Colores del logo: el puente colgante entre las montañas */
+  --logo-sol: #ffe049;
+  --logo-crema: #fff1a6;
+  --logo-monte: #2f795e;
+  --logo-noche: #0e2b33;
+  --logo-hierro: #21505b;
+  --logo-acero: #4f8387;
 
   --f-titulo: 'Civil Perfil', 'Alfa Slab One', 'Rockwell', serif;
   --f-uni: 'Graduate', 'Rockwell', serif;
